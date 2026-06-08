@@ -1,0 +1,26 @@
+# Archivo de perfiles AWS para detección de drift
+# Coloca un perfil por línea (debe coincidir con los nombres en ~/.aws/config)
+# Las líneas vacías y las que empiezan con # se ignoran
+#
+# Convención de nombres:
+#   {NombreProyecto}_{Ambiente}
+#
+# Ambientes soportados: _Cert, _Test, _CICD, _Dev, _Desarrollo, _APP, _Monit, _SANDBOX, _QA
+#
+# El script agrupa automáticamente los perfiles por proyecto.
+# Ejemplo: MiProyecto_Cert, MiProyecto_Test y MiProyecto_CICD
+#          se agrupan bajo el proyecto "MiProyecto"
+
+# Proyecto de ejemplo: Pagos
+Pagos_Servicios_Cert
+Pagos_Servicios_CICD
+Pagos_Servicios_Test
+
+# Proyecto de ejemplo: Portal Web
+Portal_Web_APP_Cert
+Portal_Web_APP_CICD
+Portal_Web_APP_Test
+
+# Proyecto de ejemplo: API Gateway
+API_Gateway_Servicios_Cert
+API_Gateway_Servicios_Dev

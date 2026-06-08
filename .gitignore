@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+
+# Archivos generados por el script
+drift_*.xlsx
+drift_*.json
+cloudformation_drift_report*.xlsx
+drift_execution.log
+
+# macOS
+.DS_Store
+
+# Perfiles reales (cada usuario configura el suyo)
+profiles_file.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Excel temporales
+~$*.xlsx
